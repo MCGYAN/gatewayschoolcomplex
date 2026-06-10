@@ -20,7 +20,7 @@ export function Hero() {
       <div className="relative mx-auto flex min-h-[72vh] max-w-7xl items-end px-4 pb-14 pt-28 sm:min-h-[85vh] sm:items-center sm:px-6 sm:pb-0 sm:pt-0">
         <div className="max-w-xl sm:glass-dark sm:rounded-2xl sm:p-10">
           <p className="text-sm font-medium tracking-wide text-white">
-            Preschool to Senior High · Accra, Ghana
+            Preschool to Senior High · {siteConfig.location}
           </p>
           <h1 className="mt-3 font-display text-3xl font-semibold leading-[1.12] text-white sm:text-5xl lg:text-[3.25rem]">
             {siteConfig.tagline}

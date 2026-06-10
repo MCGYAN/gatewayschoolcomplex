@@ -1,4 +1,5 @@
 import { AdminHeader } from "@/components/admin/AdminHeader";
+import { siteConfig } from "@/lib/content";
 
 const pages = [
   { name: "Homepage", sections: 9, lastUpdated: "Jun 8, 2026" },
@@ -46,7 +47,7 @@ export default function AdminContentPage() {
               { label: "Site Tagline", value: "Building Foundations. Shaping Futures." },
               { label: "Contact Phone", value: "+233 30 123 4567" },
               { label: "Contact Email", value: "info@gatewayschool.edu.gh" },
-              { label: "Address", value: "Accra, Greater Accra Region, Ghana" },
+              { label: "Address", value: siteConfig.address },
             ].map((field) => (
               <div key={field.label}>
                 <label className="mb-1.5 block text-sm font-medium text-navy">

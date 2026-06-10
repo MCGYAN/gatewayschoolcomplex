@@ -7,7 +7,8 @@ export const siteConfig = {
   phoneAlt: "+233 24 567 8901",
   email: "info@gatewayschool.edu.gh",
   admissionsEmail: "admissions@gatewayschool.edu.gh",
-  address: "Accra, Greater Accra Region, Ghana",
+  location: "Kasoa Windyhill",
+  address: "Kasoa Windyhill, Central Region, Ghana",
   social: {
     facebook: "#",
     instagram: "#",

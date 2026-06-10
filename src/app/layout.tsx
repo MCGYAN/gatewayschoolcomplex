@@ -20,20 +20,20 @@ export const metadata: Metadata = {
     template: "%s | Gateway School",
   },
   description:
-    "Gateway School Complex and Trusted Gate High School provide a complete educational journey in Ghana — from preschool through senior high school.",
+    "Gateway School Complex and Trusted Gate High School provide a complete educational journey in Kasoa Windyhill — from preschool through senior high school.",
   keywords: [
     "Gateway School Complex",
     "Trusted Gate High School",
-    "Ghana school",
-    "Accra school",
+    "Kasoa Windyhill school",
+    "Kasoa school",
     "private school Ghana",
-    "preschool Ghana",
-    "senior high school Ghana",
+    "preschool Kasoa",
+    "senior high school Kasoa",
   ],
   openGraph: {
     title: "Gateway School Complex & Trusted Gate High School",
     description:
-      "Building Foundations. Shaping Futures. A premium educational journey in Ghana.",
+      "Building Foundations. Shaping Futures. A premium educational journey in Kasoa Windyhill.",
     locale: "en_GH",
     type: "website",
   },

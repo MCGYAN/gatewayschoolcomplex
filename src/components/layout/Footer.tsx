@@ -11,7 +11,7 @@ export function Footer() {
             <Logo size="sm" light href="/" />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/70">
               Gateway School Complex & Trusted Gate High School. Preschool
-              through senior high in Accra, Ghana.
+              through senior high in {siteConfig.location}.
             </p>
             <Link
               href="/admissions"
