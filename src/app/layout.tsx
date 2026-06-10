@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://gatewayschoolcomplex.vercel.app";
+
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
@@ -15,6 +18,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Gateway School Complex & Trusted Gate High School",
     template: "%s | Gateway School",
@@ -30,12 +34,36 @@ export const metadata: Metadata = {
     "preschool Kasoa",
     "senior high school Kasoa",
   ],
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/logo.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   openGraph: {
     title: "Gateway School Complex & Trusted Gate High School",
     description:
       "Building Foundations. Shaping Futures. A premium educational journey in Kasoa Windyhill.",
+    url: siteUrl,
+    siteName: "Gateway School Complex",
     locale: "en_GH",
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Gateway School Complex & Trusted Gate High School logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Gateway School Complex & Trusted Gate High School",
+    description:
+      "Building Foundations. Shaping Futures. A premium educational journey in Kasoa Windyhill.",
+    images: ["/og-image.png"],
   },
 };
 
